@@ -1,0 +1,151 @@
+---
+
+---
+
+---
+import "../styles/global.css";
+---
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV - Ivan Gutiérrez</title>
+  </head>
+
+  <body class="bg-gradient-to-br from-blue-50 via-white to-gray-50 text-gray-800 font-sans">
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur shadow-md py-8 border-b border-gray-100">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <img
+          src="https://api.dicebear.com/7.x/avataaars/svg?seed=ivan"
+          alt="Foto de perfil"
+          class="w-28 h-28 mx-auto rounded-full shadow-md border-4 border-blue-100"
+        />
+        <h1 class="text-4xl font-bold text-blue-700 mt-4">Ivan Gutiérrez</h1>
+        <p class="text-lg text-gray-600 mt-1">Desarrollador Web | Frontend | Diseñador UI</p>
+
+        <div class="flex justify-center flex-wrap gap-4 mt-4 text-sm text-gray-500">
+          <a href="mailto:ivan@example.com" class="hover:text-blue-600 transition-colors"
+            >📧 ivan@example.com</a
+          >
+          <a href="https://linkedin.com/in/tuusuario" class="hover:text-blue-600 transition-colors"
+            >🔗 LinkedIn</a
+          >
+          <a href="https://github.com/tuusuario" class="hover:text-blue-600 transition-colors"
+            >💻 GitHub</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="max-w-4xl mx-auto px-6 py-10 space-y-10">
+      <!-- Sobre mí -->
+      <section class="bg-white shadow-sm rounded-2xl p-6 border border-gray-100">
+        <h2 class="text-2xl font-semibold mb-4 text-blue-700 flex items-center gap-2">
+          <span>👋</span> Sobre mí
+        </h2>
+        <p class="leading-relaxed text-gray-700">
+          Soy un desarrollador apasionado por el diseño limpio, el código bien estructurado
+          y las experiencias de usuario fluidas. Me encanta aprender nuevas tecnologías
+          y colaborar en proyectos que generen impacto visual y técnico.
+        </p>
+      </section>
+
+      <!-- Experiencia -->
+      <section class="bg-white shadow-sm rounded-2xl p-6 border border-gray-100">
+        <h2 class="text-2xl font-semibold mb-4 text-blue-700 flex items-center gap-2">
+          <span>💼</span> Experiencia
+        </h2>
+        <div class="space-y-6">
+          <div class="border-l-4 border-blue-400 pl-4">
+            <h3 class="text-xl font-bold">Frontend Developer — Empresa X</h3>
+            <p class="text-sm text-gray-500 mb-2">2023 - Presente</p>
+            <ul class="list-disc pl-5 text-gray-700">
+              <li>Desarrollo de interfaces interactivas con React y Tailwind.</li>
+              <li>Optimización de rendimiento y accesibilidad.</li>
+              <li>Trabajo en equipo con metodologías ágiles (Scrum).</li>
+            </ul>
+          </div>
+
+          <div class="border-l-4 border-blue-400 pl-4">
+            <h3 class="text-xl font-bold">Diseñador UI Freelance</h3>
+            <p class="text-sm text-gray-500 mb-2">2021 - 2023</p>
+            <ul class="list-disc pl-5 text-gray-700">
+              <li>Diseño de experiencias de usuario y prototipos en Figma.</li>
+              <li>Creación de landing pages optimizadas para conversión.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Educación -->
+      <section class="bg-white shadow-sm rounded-2xl p-6 border border-gray-100">
+        <h2 class="text-2xl font-semibold mb-4 text-blue-700 flex items-center gap-2">
+          <span>🎓</span> Educación
+        </h2>
+        <div class="border-l-4 border-blue-400 pl-4">
+          <h3 class="font-bold">Ingeniería en Sistemas Computacionales</h3>
+          <p class="text-sm text-gray-500">Universidad ABC — 2018 - 2023</p>
+        </div>
+      </section>
+
+      <!-- Habilidades -->
+      <section class="bg-white shadow-sm rounded-2xl p-6 border border-gray-100">
+        <h2 class="text-2xl font-semibold mb-4 text-blue-700 flex items-center gap-2">
+          <span>⚙️</span> Habilidades
+        </h2>
+        <div class="flex flex-wrap gap-3">
+          <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-medium shadow-sm hover:bg-blue-200 transition">
+            HTML
+          </span>
+          <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-medium shadow-sm hover:bg-blue-200 transition">
+            CSS
+          </span>
+          <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-medium shadow-sm hover:bg-blue-200 transition">
+            JavaScript
+          </span>
+          <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-medium shadow-sm hover:bg-blue-200 transition">
+            Astro
+          </span>
+          <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-medium shadow-sm hover:bg-blue-200 transition">
+            Tailwind CSS
+          </span>
+          <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-medium shadow-sm hover:bg-blue-200 transition">
+            React
+          </span>
+          <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-medium shadow-sm hover:bg-blue-200 transition">
+            Git
+          </span>
+        </div>
+      </section>
+
+      <!-- Proyectos destacados -->
+      <section class="bg-white shadow-sm rounded-2xl p-6 border border-gray-100">
+        <h2 class="text-2xl font-semibold mb-4 text-blue-700 flex items-center gap-2">
+          <span>🚀</span> Proyectos destacados
+        </h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="border rounded-xl p-4 hover:shadow-lg transition-shadow">
+            <h3 class="font-semibold text-lg text-blue-600">Portafolio Personal</h3>
+            <p class="text-gray-600 mt-1">Sitio web responsivo creado con Astro y Tailwind.</p>
+            <a href="#" class="text-blue-500 text-sm hover:underline mt-2 inline-block">Ver proyecto →</a>
+          </div>
+
+          <div class="border rounded-xl p-4 hover:shadow-lg transition-shadow">
+            <h3 class="font-semibold text-lg text-blue-600">Dashboard React</h3>
+            <p class="text-gray-600 mt-1">Panel administrativo moderno con gráficos y temas oscuros.</p>
+            <a href="#" class="text-blue-500 text-sm hover:underline mt-2 inline-block">Ver proyecto →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center text-sm text-gray-500 py-6 border-t mt-10">
+      © 2025 Ivan Gutiérrez — Desarrollado con <span class="text-blue-600 font-semibold">Astro ⚡</span> y Tailwind
+    </footer>
+  </body>
+</html>
